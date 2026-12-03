@@ -36,7 +36,7 @@
   "devDependencies": {
     "@babel/cli": "^7.29.7",
     "@babel/core": "7.29.6",
-    "ansi-regex": "^6.3.0",
+    "ansi-regex": "^6.6.0",
     "assets-webpack-plugin": "3.9.7",
     "babel": "6.23.0",
     "babel-loader": "8.0.4",
@@ -44,7 +44,7 @@
     "command-line-args": "5.2.1",
     "copy-webpack-plugin": "14.0.0",
     "css-loader": "5.2.4",
-    "css-what": "^8.0.0",
+    "css-what": "^8.1.0",
     "cssnano": "5.0.5",
     "db-migrate": "0.11.12",
     "db-migrate-pg": "1.2.2",
