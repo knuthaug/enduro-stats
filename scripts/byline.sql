@@ -738,7 +738,7 @@ UPDATE riders set byline_text='Radim Hamal', byline_url='', image_mode='portrait
 UPDATE riders set byline_text='Radim Hamal', byline_url='', image_mode='portrait' where uid='4e2c4227c3564a962f8436d92f4637e1';/*Steffen Johannesen*/
 UPDATE riders set byline_text='Radim Hamal', byline_url='', image_mode='portrait' where uid='7887aef6f2af5f6e2768fa0a936bbcad';/*Viktor Elofsson*/
 UPDATE riders set byline_text='Radim Hamal', byline_url='', image_mode='portrait' where uid='b57ce9cc6fa62137fe0a171b1ba1b0dc';/*Johan Schjerve*/
-UPDATE riders set byline_text='Radim Hamal', byline_url='', image_mode='portrait' where uid='f9e9064d3b7b014b4128751b8417b962';/*Håvard Sefland*/
+UPDATE riders set byline_text='Radim Hamal', byline_url='', image_mode='portrait' where uid='80714d8525817e11ca51055c3411c8cd';/*Håvard Sefland*/
 UPDATE riders set byline_text='Radim Hamal', byline_url='', image_mode='portrait' where uid='418cd08f772fdc6045643c546d06cb96';/*Tommy Varg*/
 UPDATE riders set byline_text='Radim Hamal', byline_url='', image_mode='portrait' where uid='cc42460d72615b186fb9f4b5d876012a';/*Elias Tødås*/
 UPDATE riders set byline_text='Radim Hamal', byline_url='', image_mode='portrait' where uid='9da359fbdf0493a5dab75bf8d1a01db8';/*Isak Solomon*/

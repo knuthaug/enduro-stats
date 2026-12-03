@@ -56,6 +56,14 @@ function setupSearch() {
       return false;
     }
 
+    if (!/^[A-Za-z0-9_-]+$/.test(_value)) {
+      e.preventDefault();
+      return false;
+    }
+
+    search.setAttribute("data-uid", _value);
+    window.location.replace("/rytter/" + encodeURIComponent(_value));
+
     search.setAttribute("data-uid", _value);
     window.location.replace("/rytter/" + _value);
     e.preventDefault();
