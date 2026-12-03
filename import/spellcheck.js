@@ -169,6 +169,7 @@ const subs = {
   "Tord Kylling": "Tord Irgens Kylling",
   "Sten Andre Stenkjaer": "Sten André Stenkjær",
   "Sten Andre Stenkjær": "Sten André Stenkjær",
+  "Håvard Sefland": "Håvard A. Sefland",
 };
 
 function check(name) {
