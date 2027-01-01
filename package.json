@@ -34,7 +34,7 @@
   },
   "homepage": "https://github.com/knuthaug/enduro-stats#readme",
   "devDependencies": {
-    "@babel/cli": "^7.29.7",
+    "@babel/cli": "^7.29.20",
     "@babel/core": "7.29.6",
     "ansi-regex": "^6.6.0",
     "assets-webpack-plugin": "3.9.7",
